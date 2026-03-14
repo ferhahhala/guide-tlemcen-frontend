@@ -1,0 +1,177 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+}
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#0b0b0b;
+color:white;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+background:black;
+border-bottom:1px solid #222;
+}
+
+.logo{
+font-size:20px;
+font-weight:600;
+color:white;
+}
+
+.logo span{
+color:#d4af37;
+}
+
+.menu a{
+margin-left:30px;
+text-decoration:none;
+color:white;
+transition:0.3s;
+}
+
+.menu a:hover{
+color:#d4af37;
+}
+
+/* SEARCH */
+
+.search-box input{
+background:#111;
+border:1px solid #333;
+padding:8px 15px;
+border-radius:20px;
+color:white;
+outline:none;
+}
+
+.search-box input:focus{
+border:1px solid #d4af37;
+box-shadow:0 0 8px #d4af37;
+}
+
+
+/* MENU */
+
+.menu a{
+    margin-left:25px;
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    font-size:15px;
+    position:relative;
+    transition:0.3s;
+}
+
+.menu a:hover{
+color:#d4af37;
+}
+.menu a::after{
+ content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:#d4af37;
+    left:0;
+    bottom:-5px;
+    transition:0.3s;
+}
+.menu a:hover::after{
+width:100%;
+}
+/* HERO */
+.hero{
+text-align:center;
+padding:10px 20px;
+position:relative;
+background: linear-gradient(180deg,#0b0b0b,#111);
+
+}
+.hero h1{
+ font-size:50px;
+    color:#d4af37;
+    margin-bottom:15px;
+    text-shadow: 0 0 15px rgba(212,175,55,0.6), 0 0 30px rgba(212,175,55,0.3);
+}
+.hero p{
+color:#ccc;
+font-size:18px;
+}
+/* CATEGORIES */
+.categories{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:10px;
+padding:30px 8%;
+}
+/* CARD */
+.card{
+
+background:#111;
+ background:#111;
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+    border:1px solid #d4af37;
+    box-shadow:0 5px 20px rgba(212,175,55,0.2);
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.card:hover{
+ transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(212,175,55,0.5);
+
+}
+
+/* IMAGE */
+
+.card img{
+ width:100%;
+    height:180px;
+    object-fit:cover;
+    border-bottom:1px solid #d4af37;
+}
+
+/* TEXT */
+
+.card h3{
+
+margin-top:15px;
+ text-shadow: 0 0 5px rgba(212,175,55,0.5);
+color:#d4af37;
+
+}
+
+.card p{
+
+padding:10px 20px 20px;
+
+color:#ccc;
+
+font-size:14px;
+
+}
+
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .hero h1{
+        font-size:36px;
+    }
+    .search-box input{
+        width:180px;
+    }
+    .categories{
+        gap:20px;
+    }
+}

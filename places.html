@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Places Touristiques - Tlemcen</title>
+
+<link rel="stylesheet" href="assets/css/places.css">
+<script src="assets/js/main.js"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+<div class="logo">
+Guide touristique <span>•</span>
+</div>
+
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Rechercher un lieu...">
+</div>
+
+<nav class="menu">
+<a href="index.html">Accueil</a>
+<a href="#">À propos</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+<div class="hero-content">
+
+<span class="tag">GUIDE TOURISTIQUE</span>
+
+<h1>Places Touristiques de Tlemcen</h1>
+
+<p>
+Découvrez les monuments et lieux historiques qui font la beauté
+et la richesse culturelle de Tlemcen.
+</p>
+
+</div>
+
+</section>
+
+<!-- TITLE -->
+<section class="section-title">
+
+<h2>Notre sélection</h2>
+
+</section>
+
+<!-- PLACES GRID -->
+<section class="places-container">
+
+<!-- Place 1 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1604085575895-d1b4c1a59a91" alt="Grande Mosquée de Tlemcen">
+<div class="card-content">
+<h3>Grande Mosquée de Tlemcen</h3>
+<div class="rating"><span>★</span><span>★</span><span>★</span><span>☆</span><span>☆</span></div>
+<div class="favorite"><span class="heart" onclick="toggleFavorite(this)">♡</span></div>
+<p>Un monument historique datant de l'époque almoravide.</p>
+<a href="https://www.google.com/maps/search/?api=1&query=Grande+Mosquée+de+Tlemcen" target="_blank">📍 Voir sur Google Maps</a>
+</div>
+</div>
+
+<!-- Place 2 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Plateau de Lalla Setti">
+<div class="card-content">
+<h3>Plateau de Lalla Setti</h3>
+<div class="rating"><span>★</span><span>★</span><span>★</span><span>★</span><span>☆</span></div>
+<div class="favorite"><span class="heart" onclick="toggleFavorite(this)">♡</span></div>
+<p>Un lieu touristique offrant une vue panoramique sur la ville.</p>
+<a href="https://www.google.com/maps/search/?api=1&query=Plateau+de+Lalla+Setti" target="_blank">📍 Voir sur Google Maps</a>
+</div>
+</div>
+
+<!-- Place 3 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b" alt="Les Grottes de Beni Add">
+<div class="card-content">
+<h3>Les Grottes de Beni Add</h3>
+<div class="rating"><span>★</span><span>★</span><span>★</span><span>☆</span><span>☆</span></div>
+<div class="favorite"><span class="heart" onclick="toggleFavorite(this)">♡</span></div>
+<p>Un site naturel impressionnant avec des formations rocheuses uniques.</p>
+<a href="https://www.google.com/maps/search/?api=1&query=Les+Grottes+de+Beni+Add" target="_blank">📍 Voir sur Google Maps</a>
+</div>
+</div>
+
+<!-- Place 4 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1549893074-4bcf0a9a13a2" alt="Palais El Mechouar">
+<div class="card-content">
+<h3>Palais El Mechouar</h3>
+<div class="rating"><span>★</span><span>★</span><span>★</span><span>★</span><span>☆</span></div>
+<div class="favorite"><span class="heart" onclick="toggleFavorite(this)">♡</span></div>
+<p>Un palais historique symbole du patrimoine de Tlemcen.</p>
+<a href="https://www.google.com/maps/search/?api=1&query=Palais+El+Mechouar" target="_blank">📍 Voir sur Google Maps</a>
+</div>
+</div>
+
+<!-- Place 5 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1534447677768-be436bb09401" alt="Mosquée Sidi Boumediene">
+<div class="card-content">
+<h3>Mosquée Sidi Boumediene</h3>
+<div class="rating"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+<div class="favorite"><span class="heart" onclick="toggleFavorite(this)">♡</span></div>
+<p>Un site religieux important avec une architecture magnifique.</p>
+<a href="https://www.google.com/maps/search/?api=1&query=Mosquée+Sidi+Boumediene" target="_blank">📍 Voir sur Google Maps</a>
+</div>
+</div>
+
+<!-- Place 6 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1" alt="Parc National de Tlemcen">
+<div class="card-content">
+<h3>Parc National de Tlemcen</h3>
+<div class="rating"><span>★</span><span>★</span><span>★</span><span>☆</span><span>☆</span></div>
+<div class="favorite"><span class="heart" onclick="toggleFavorite(this)">♡</span></div>
+<p>Un espace naturel idéal pour les amoureux de la nature.</p>
+<a href="https://www.google.com/maps/search/?api=1&query=Parc+National+de+Tlemcen" target="_blank">📍 Voir sur Google Maps</a>
+</div>
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-col">
+<h3>Guide touristique</h3>
+<p>
+Votre portail premium pour découvrir la culture,
+l'histoire et les lieux touristiques de Tlemcen.
+</p>
+</div>
+
+<div class="footer-col">
+<h3>Liens rapides</h3>
+<a href="index.html">Accueil</a>
+<a href="restaurants.html">Restaurants</a>
+<a href="hotels.html">Hôtels</a>
+<a href="places.html">Monuments</a>
+</div>
+
+<div class="footer-col">
+<h3>Contact</h3>
+<p>contact@guide-tlemcen.dz</p>
+<p>+213 43 XX XX XX</p>
+</div>
+
+</div>
+
+<p class="copyright">
+© 2025 Guide Touristique Tlemcen
+</p>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Restaurants de Tlemcen</title>
+
+<link rel="stylesheet" href="assets/css/restaurants.css">
+<script src="assets/js/main.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+
+<div class="logo">
+Guide touristique <span>•</span>
+</div>
+
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Rechercher un restaurant...">
+</div>
+
+<nav class="menu">
+<a href="#">Accueil</a>
+<a href="#">À propos</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<span class="tag">GUIDE TOURISTIQUE</span>
+
+<h1>Restaurants de Tlemcen</h1>
+
+<p>
+Découvrez les meilleurs restaurants de la ville. Une sélection exquise
+de la gastronomie locale, orientale et internationale.
+</p>
+
+</div>
+
+</section>
+
+<!-- TITLE -->
+
+<section class="section-title">
+
+<h2>Notre sélection</h2>
+
+</section>
+
+<!-- RESTAURANTS GRID -->
+
+<section class="restaurants-container">
+
+<!-- Restaurant 1 -->
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1555992336-03a23c7b20ee" alt="Restaurant El Mechoui">
+  <div class="card-content">
+    <h3>Restaurant El Mechoui</h3>
+    <div class="rating">
+      <span>★</span><span>★</span><span>★</span><span>☆</span><span>☆</span>
+    </div>
+    <div class="favorite">
+      <span class="heart" onclick="toggleFavorite(this)">♡</span>
+    </div>
+    <p>Spécialités de viandes grillées traditionnelles cuites à la perfection.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=Restaurant+El+Mechoui+Tlemcen" target="_blank">
+    📍 Voir sur Google Maps
+    </a>
+  </div>
+</div>
+
+<!-- Restaurant 2 -->
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Le Palais Ottoman">
+  <div class="card-content">
+    <h3>Le Palais Ottoman</h3>
+    <div class="rating">
+      <span>★</span><span>★</span><span>★</span><span>★</span><span>☆</span>
+    </div>
+    <div class="favorite">
+      <span class="heart" onclick="toggleFavorite(this)">♡</span>
+    </div>
+    <p>Cuisine turque et orientale raffinée dans un cadre somptueux.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=Le+Palais+Ottoman+Tlemcen" target="_blank">
+    📍 Voir sur Google Maps
+    </a>
+  </div>
+</div>
+
+<!-- Restaurant 3 -->
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1" alt="Dar Tlemcen">
+  <div class="card-content">
+    <h3>Dar Tlemcen</h3>
+    <div class="rating">
+      <span>★</span><span>★</span><span>★</span><span>☆</span><span>☆</span>
+    </div>
+    <div class="favorite">
+      <span class="heart" onclick="toggleFavorite(this)">♡</span>
+    </div>
+    <p>Dégustez les plats ancestraux dans une maison traditionnelle.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=Dar+Tlemcen" target="_blank">
+    📍 Voir sur Google Maps
+    </a>
+  </div>
+</div>
+
+<!-- Restaurant 4 -->
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5" alt="La Terrasse Dorée">
+  <div class="card-content">
+    <h3>La Terrasse Dorée</h3>
+    <div class="rating">
+      <span>★</span><span>★</span><span>★</span><span>★</span><span>☆</span>
+    </div>
+    <div class="favorite">
+      <span class="heart" onclick="toggleFavorite(this)">♡</span>
+    </div>
+    <p>Restaurant panoramique avec une vue incroyable sur la ville.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=La+Terrasse+Dorée+Tlemcen" target="_blank">
+    📍 Voir sur Google Maps
+    </a>
+  </div>
+</div>
+
+<!-- Restaurant 5 -->
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="Le Jardin d'Andalousie">
+  <div class="card-content">
+    <h3>Le Jardin d'Andalousie</h3>
+    <div class="rating">
+      <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+    </div>
+    <div class="favorite">
+      <span class="heart" onclick="toggleFavorite(this)">♡</span>
+    </div>
+    <p>Cuisine méditerranéenne dans un cadre verdoyant et paisible.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=Le+Jardin+d'Andalousie+Tlemcen" target="_blank">
+    📍 Voir sur Google Maps
+    </a>
+  </div>
+</div>
+
+<!-- Restaurant 6 -->
+<div class="card">
+  <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Café de la Paix">
+  <div class="card-content">
+    <h3>Café de la Paix</h3>
+    <div class="rating">
+      <span>★</span><span>★</span><span>★</span><span>☆</span><span>☆</span>
+    </div>
+    <div class="favorite">
+      <span class="heart" onclick="toggleFavorite(this)">♡</span>
+    </div>
+    <p>Café artisanal et pâtisseries orientales fines.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=Café+de+la+Paix+Tlemcen" target="_blank">
+    📍 Voir sur Google Maps
+    </a>
+  </div>
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-col">
+
+<h3>Guide touristique</h3>
+
+<p>
+Votre portail premium pour découvrir la beauté, l'histoire et
+la gastronomie de Tlemcen.
+</p>
+
+</div>
+
+<div class="footer-col">
+
+<h3>Liens rapides</h3>
+
+<a href="#">Accueil</a>
+<a href="#">Restaurants</a>
+<a href="#">Hôtels</a>
+<a href="#">Monuments</a>
+
+</div>
+
+<div class="footer-col">
+
+<h3>Contact</h3>
+
+<p>contact@guide-tlemcen.dz</p>
+<p>+213 43 XX XX XX</p>
+
+</div>
+
+</div>
+
+<p class="copyright">
+© 2025 Guide Touristique Tlemcen. Tous droits réservés.
+</p>
+
+</footer>
+
+</body>
+</html>

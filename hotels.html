@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hôtels - Tlemcen</title>
+
+<link rel="stylesheet" href="assets/css/hotels.css">
+<script src="assets/js/main.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+
+<div class="logo">
+Guide touristique <span>•</span>
+</div>
+
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Rechercher un hôtel...">
+</div>
+
+<nav class="menu">
+<a href="index.html">Accueil</a>
+<a href="#">À propos</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<span class="tag">GUIDE TOURISTIQUE</span>
+
+<h1>Hôtels de Tlemcen</h1>
+
+<p>
+Découvrez les meilleurs hôtels de la ville.
+Confort, luxe et hospitalité pour un séjour inoubliable.
+</p>
+
+</div>
+
+</section>
+
+<!-- TITLE -->
+
+<section class="section-title">
+
+<h2>Notre sélection</h2>
+
+</section>
+
+<!-- HOTELS GRID -->
+
+<section class="hotels-container">
+
+<!-- Hôtel 1 -->
+<div class="card">
+  <img src="assets/images/renaissance.jpeg" alt="Hôtel Renaissance">
+  <div class="card-content">
+    <h3>Hôtel Renaissance</h3>
+    <div class="rating">
+      <span>★</span><span>★</span><span>★</span><span>☆</span><span>☆</span>
+    </div>
+    <div class="favorite">
+      <span class="heart" onclick="toggleFavorite(this)">♡</span>
+    </div>
+    <p>Un hôtel moderne offrant luxe et confort au cœur de Tlemcen.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=Hôtel+Renaissance+Tlemcen" target="_blank">📍 Voir sur Google Maps</a>
+  </div>
+</div>
+
+<!-- Hôtel 2 -->
+<div class="card">
+  <img src="assets/images/zianides.jpeg" alt="Hôtel Les Zianides">
+  <div class="card-content">
+    <h3>Hôtel Les Zianides</h3>
+    <div class="rating">
+      <span>★</span><span>★</span><span>★</span><span>★</span><span>☆</span>
+    </div>
+    <div class="favorite">
+      <span class="heart" onclick="toggleFavorite(this)">♡</span>
+    </div>
+    <p>Un établissement élégant avec services haut de gamme.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=Hôtel+Les+Zianides+Tlemcen" target="_blank">📍 Voir sur Google Maps</a>
+  </div>
+</div>
+
+<!-- Hôtel 3 -->
+<div class="card">
+  <img src="assets/images/stambouli.jpeg" alt="Hôtel Stambouli">
+  <div class="card-content">
+    <h3>Hôtel Stambouli</h3>
+    <div class="rating">
+      <span>★</span><span>★</span><span>★</span><span>☆</span><span>☆</span>
+    </div>
+    <div class="favorite">
+      <span class="heart" onclick="toggleFavorite(this)">♡</span>
+    </div>
+    <p>Un hôtel confortable proche des monuments historiques.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=Hôtel+Stambouli+Tlemcen" target="_blank">📍 Voir sur Google Maps</a>
+  </div>
+</div>
+
+<!-- Hôtel 4 -->
+<div class="card">
+  <img src="assets/images/grandbassin.jpeg" alt="Hôtel Grand Bassin">
+  <div class="card-content">
+    <h3>Hôtel Grand Bassin</h3>
+    <div class="rating">
+      <span>★</span><span>★</span><span>★</span><span>★</span><span>☆</span>
+    </div>
+    <div class="favorite">
+      <span class="heart" onclick="toggleFavorite(this)">♡</span>
+    </div>
+    <p>Hôtel luxueux avec vue magnifique et chambres modernes.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=Hôtel+Grand+Bassin+Tlemcen" target="_blank">📍 Voir sur Google Maps</a>
+  </div>
+</div>
+
+<!-- Hôtel 5 -->
+<div class="card">
+  <img src="assets/images/relax.jpeg" alt="Hôtel Relax">
+  <div class="card-content">
+    <h3>Hôtel Relax</h3>
+    <div class="rating">
+      <span>★</span><span>★</span><span>★</span><span>☆</span><span>☆</span>
+    </div>
+    <div class="favorite">
+      <span class="heart" onclick="toggleFavorite(this)">♡</span>
+    </div>
+    <p>Ambiance traditionnelle et accueil chaleureux.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=Hôtel+Relax+Tlemcen" target="_blank">📍 Voir sur Google Maps</a>
+  </div>
+</div>
+
+<!-- Hôtel 6 -->
+<div class="card">
+  <img src="assets/images/ibis.jpeg" alt="Hôtel Ibis">
+  <div class="card-content">
+    <h3>Hôtel Ibis</h3>
+    <div class="rating">
+      <span>★</span><span>★</span><span>★</span><span>★</span><span>☆</span>
+    </div>
+    <div class="favorite">
+      <span class="heart" onclick="toggleFavorite(this)">♡</span>
+    </div>
+    <p>Un palace prestigieux offrant un séjour exceptionnel.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=Hôtel+Ibis+Tlemcen" target="_blank">📍 Voir sur Google Maps</a>
+  </div>
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-col">
+
+<h3>Guide touristique</h3>
+
+<p>
+Votre portail premium pour découvrir la beauté,
+la culture et les hôtels de Tlemcen.
+</p>
+
+</div>
+
+<div class="footer-col">
+
+<h3>Liens rapides</h3>
+
+<a href="index.html">Accueil</a>
+<a href="restaurants.html">Restaurants</a>
+<a href="hotels.html">Hôtels</a>
+<a href="places.html">Places</a>
+
+</div>
+
+<div class="footer-col">
+
+<h3>Contact</h3>
+
+<p>halaferhah@gmail.com</p>
+<p>+213 676606213</p>
+
+</div>
+
+</div>
+
+<p class="copyright">
+
+© 2025 Guide Touristique Tlemcen
+
+</p>
+
+</footer>
+
+</body>
+</html>
